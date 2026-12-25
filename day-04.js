@@ -57,12 +57,10 @@ console.log(isEven(7));
 // Also write square as an arrow function.
 // console.log(isEvenArrow(8));  // true
 // console.log(square(9));       // 81
-const isEven = (n) => n % 2 === 0;
+const isEvenArrow = (n) => n % 2 === 0;
 const square = (n) => n * n;
-console.log(isEven(8));
+console.log(isEvenArrow(8));
 console.log(square(9));
-
-
 
 
 
